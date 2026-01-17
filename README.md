@@ -87,8 +87,6 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=your_db_password
 DB_NAME=roxiler_store_rating
-
-JWT_SECRET=your_jwt_secret
 ```
 
 ---
