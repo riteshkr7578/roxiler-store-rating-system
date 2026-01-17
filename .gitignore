@@ -1,0 +1,23 @@
+# node
+node_modules/
+
+# env files
+.env
+.env.local
+.env.*
+
+# frontend
+frontend/dist/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
